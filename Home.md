@@ -1,3 +1,6 @@
+The script for GAMEPAD:
+
+```javascript
 /**
  * Bacon's Xbox 360 Detection
  *
@@ -137,4 +140,4 @@ window.addEventListener('load', gameLoop);
  *    - Add support for multiple controllers by iterating through all detected gamepads.
  *    - Implement event listeners for `gamepadconnected` and `gamepaddisconnected` events to handle dynamic connections.
  *    - Allow users to remap buttons or customize thresholds via a settings menu.
- */
+ */```
